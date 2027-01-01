@@ -1,4 +1,0 @@
-admission_id,patient_id,department,risk_score,insurer,outreach_status
-ADM_018682,PAT_006554,Cardiology,0.7412,State / PM-JAY,Script Generated - Pending Nurse Call
-ADM_007029,PAT_002216,Pulmonology,0.86,Star Health,Script Generated - Pending Nurse Call
-ADM_018231,PAT_006360,Neurology,0.7575,Star Health,Script Generated - Pending Nurse Call
