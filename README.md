@@ -225,7 +225,7 @@ Healthcare-Readmission-GenAI-Analytics/
 
 ![Prioritized High-Risk Discharge Queue](01_genai_copilot_outreach.png)
 
-![Generated Care Checklist, Nurse Call Script & Mediclaim Note](01.1.png)
+![Generated Care Checklist, Nurse Call Script & Mediclaim Note](01_1.png)
 
 
 
