@@ -217,31 +217,31 @@ Healthcare-Readmission-GenAI-Analytics/
 
 ### 1. Global SHAP Feature Importance (Top Clinical & Operational Drivers)
 
-![SHAP Summary](dashboard/shap_summary.png)
+![SHAP Summary](shap_summary.png)
 
 
 
 ### 2. High-Risk Discharge Queue & Live Gemini Outreach Plan (Tab 1)
 
-![Prioritized High-Risk Discharge Queue](dashboard/01_genai_copilot_outreach.png)
+![Prioritized High-Risk Discharge Queue](01_genai_copilot_outreach.png)
 
-![Generated Care Checklist, Nurse Call Script & Mediclaim Note](dashboard/01.1.png)
+![Generated Care Checklist, Nurse Call Script & Mediclaim Note](01.1.png)
 
 
 
 ### 3. RAG-Grounded Mediclaim & Clinical Protocol Q&A (Tab 2)
 
-![RAG Q1 - Room Rent Cap & Co-Payment Clauses](dashboard/02_Q1.png)
+![RAG Q1 - Room Rent Cap & Co-Payment Clauses](02_Q1.png)
 
-![RAG Q2 - High-Risk Polypharmacy Discharge Protocol](dashboard/02_Q2.png)
+![RAG Q2 - High-Risk Polypharmacy Discharge Protocol](02_Q2.png)
 
-![RAG Q3 - Emergency TPA Intimation & Grounding Guardrail](dashboard/02_Q3.png)
+![RAG Q3 - Emergency TPA Intimation & Grounding Guardrail](02_Q3.png)
 
 
 
 ### 4. Automated Internal Operations Triage Log (Tab 3)
 
-![Internal Coordinator Outreach Log](dashboard/03.png)
+![Internal Coordinator Outreach Log](03.png)
 
 
 
