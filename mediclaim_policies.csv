@@ -1,6 +1,0 @@
-policy_id,insurer_name,plan_name,insurance_type,sum_insured_inr,copay_pct,room_rent_cap_inr_day,icu_cap_inr_day,pre_auth_required,sub_limit_pct,waiting_period_days,claim_settlement_tat_days
-MED_STAR_5L,Star Health,Family Health Optima,Private,500000,10,5000,10000,Yes,0,30,7
-MED_NIVA_10L,Niva Bupa,ReAssure 2.0,Private,1000000,0,0,0,Yes,0,30,5
-MED_ICICI_5L,ICICI Lombard,Health AdvantEdge,Private,500000,20,6000,12000,Yes,50,30,10
-MED_PMJAY_5L,State / PM-JAY,Ayushman Bharat Package,Government_Scheme,500000,0,2500,5000,Yes,70,0,14
-MED_NONE_0,None,Self-Pay / Uninsured,Self_Pay,0,100,0,0,No,0,0,0
